@@ -1,6 +1,6 @@
 ## 🧱 Commit Message Style
 
-We follow the **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** convention, enhanced with **[Gitmoji](https://gitmoji.dev/)** to make commit history expressive, readable, and standardized.
+I follow the **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** convention, enhanced with **[Gitmoji](https://gitmoji.dev/)** to make commit history expressive, readable, and standardized.
 
 ### 🧩 Structure
 
